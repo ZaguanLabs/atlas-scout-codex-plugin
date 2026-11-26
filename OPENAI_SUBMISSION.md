@@ -8,7 +8,8 @@ The skills-only package for the existing Bit Lantern listing is ready for portal
 - Package `dist/bitlantern-openai-skills-1.0.0-preview.31.zip`
 - SHA-256 `471df0aa20faafc7bf759520509c126b3bd6edc363f95a134bd6af72ddda60b3`
 - Local validation passed for both skills and the five expected archive members.
-- Portal scan, submission and publication are pending.
+- The signed GitHub marketplace tag `v1.0.0-preview.31` points to `6c8e509d3470169555d99ba5a82d9ab437597e5b`. Codex 0.172.0 loaded both skills, connected to six Free tools, and completed definition and incoming reference checks against the released runtime.
+- Portal scan, submission and publication are pending. The release workstation had no connected publisher browser on 2026-11-26.
 - Release notes for the companion runtime cover stable search pagination, improved Rust and Go ownership resolution, and indexing improvements for Python, PHP and Markdown.
 
 ## Preview 30 publication status
