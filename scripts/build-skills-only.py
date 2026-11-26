@@ -13,7 +13,7 @@ from pathlib import Path
 REPOSITORY_ROOT = Path(__file__).resolve().parent.parent
 PLUGIN_ROOT = REPOSITORY_ROOT / "plugins" / "bitlantern"
 OUTPUT_DIR = REPOSITORY_ROOT / "dist"
-ARCHIVE = OUTPUT_DIR / "bitlantern-openai-skills-1.0.0-preview.30.zip"
+ARCHIVE = OUTPUT_DIR / "bitlantern-openai-skills-1.0.0-preview.31.zip"
 
 
 def main() -> None:

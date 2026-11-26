@@ -1,6 +1,15 @@
 # OpenAI Plugins Directory submission
 
-The pending Preview 30 package uses the Bit Lantern name. Update the existing listing; do not create a duplicate.
+## Preview 31 submission
+
+The skills-only package for the existing Bit Lantern listing is ready for portal review.
+
+- Version `1.0.0-preview.31`
+- Package `dist/bitlantern-openai-skills-1.0.0-preview.31.zip`
+- SHA-256 `471df0aa20faafc7bf759520509c126b3bd6edc363f95a134bd6af72ddda60b3`
+- Local validation passed for both skills and the five expected archive members.
+- Portal scan, submission and publication are pending.
+- Release notes for the companion runtime cover stable search pagination, improved Rust and Go ownership resolution, and indexing improvements for Python, PHP and Markdown.
 
 ## Preview 30 publication status
 
