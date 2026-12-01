@@ -1,5 +1,13 @@
 # OpenAI Plugins Directory submission
 
+## Preview 32 submission
+
+- Version `1.0.0-preview.32`
+- Package `dist/bitlantern-openai-skills-1.0.0-preview.32.zip`
+- Status pending submission and review
+- Release notes cover faster indexing, smaller Linux installations, and update notices for users
+  running the separately installed runtime.
+
 ## Preview 31 submission
 
 The skills-only package for the existing Bit Lantern listing is ready for portal review.
