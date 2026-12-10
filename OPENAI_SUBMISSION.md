@@ -1,5 +1,14 @@
 # OpenAI Plugins Directory submission
 
+## Preview 33 submission
+
+- Version `1.0.0-preview.33`
+- Package `dist/bitlantern-openai-skills-1.0.0-preview.33.zip`
+- SHA-256 `595064bcd0d53c5906656e456a911a2cd65b05b2b6d1a3cc82f38b02002c67c4`
+- Status pending submission and review
+- The companion runtime expands structural navigation for Java, C#, Kotlin, C, C++, Ruby, and
+  Swift and improves local file watching.
+
 ## Preview 32 submission
 
 - Version `1.0.0-preview.32`

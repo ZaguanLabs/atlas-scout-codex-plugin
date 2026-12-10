@@ -22,7 +22,7 @@ before installing the runtime. Do not weaken operating-system or organization se
 ### OpenAI Plugins Directory
 
 The existing universal Plugins Directory listing is shared by ChatGPT and Codex. It currently
-publishes Atlas Scout Preview 29; the Bit Lantern Preview 32 skills-only update is prepared and
+publishes Atlas Scout Preview 29; the Bit Lantern Preview 33 skills-only update is prepared and
 awaits portal submission:
 
 <https://chatgpt.com/plugins/plugins_6a6e427dd300819196d41d5d1f24da50>
@@ -98,7 +98,7 @@ The repository validates both the MCP-enabled Codex plugin and the skills-only a
 python3 scripts/check.py
 ```
 
-The generated archive is written to `dist/bitlantern-openai-skills-1.0.0-preview.32.zip`. Its
+The generated archive is written to `dist/bitlantern-openai-skills-1.0.0-preview.33.zip`. Its
 manifest intentionally omits `mcpServers`, and the archive contains no `.mcp.json` or `.app.json`.
 
 ## Support, privacy, and licensing
