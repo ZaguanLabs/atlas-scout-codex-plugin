@@ -1,5 +1,14 @@
 # OpenAI Plugins Directory submission
 
+## Preview 34 submission
+
+- Version `1.0.0-preview.34`
+- Package `dist/bitlantern-openai-skills-1.0.0-preview.34.zip`
+- SHA-256 `7deb5d40bb22cad16f0e16e6bb76060a911344836ce28d6103006519a739e0bc`
+- Status pending submission and review
+- The companion runtime expands semantic call and type resolution across Java, C#, Kotlin, C, C++,
+  Ruby, and Swift, initializes Tree-sitter grammars lazily, and improves Free/Pro edition guidance.
+
 ## Preview 33 submission
 
 - Version `1.0.0-preview.33`
