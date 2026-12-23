@@ -1,5 +1,15 @@
 # OpenAI Plugins Directory submission
 
+## Preview 37 submission
+
+- Version `1.0.0-preview.37`
+- Package `dist/bitlantern-openai-skills-1.0.0-preview.37.zip`
+- SHA-256 `db6edba635283939cc61bcb3d79c0f27c7a97d8ff85cf0c5f8dda6a91001a1e3`
+- Status pending submission and review
+- The companion runtime replaces SQLite3 with pure-Rust embedded HPQL (`v0.6.12`) for faster cold
+  indexing and smaller workspace index databases, automatically replaces legacy SQLite3 caches on
+  first open, and updates dependencies including security fixes.
+
 ## Preview 34 submission
 
 - Version `1.0.0-preview.34`

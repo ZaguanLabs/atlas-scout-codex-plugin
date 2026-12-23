@@ -22,7 +22,7 @@ before installing the runtime. Do not weaken operating-system or organization se
 ### OpenAI Plugins Directory
 
 The existing universal Plugins Directory listing is shared by ChatGPT and Codex. It currently
-publishes Atlas Scout Preview 29; the Bit Lantern Preview 34 skills-only update is prepared and
+publishes Atlas Scout Preview 29; the Bit Lantern Preview 37 skills-only update is prepared and
 awaits portal submission:
 
 <https://chatgpt.com/plugins/plugins_6a6e427dd300819196d41d5d1f24da50>
@@ -70,7 +70,7 @@ environment to disable checks and notices.
 
 1. `Find the definition of reconcile_workspace and show me its exact source range.`
 2. `Which functions call SymbolStore::replace_snapshot, and where are those calls?`
-3. `Trace the static path from the MCP symbol_search handler to the SQLite query.`
+3. `Trace the static path from the MCP symbol_search handler to the HPQL query.`
 4. `Summarize the indexed module architecture and the strongest cross-module dependencies.`
 5. `Estimate the bounded edit impact of changing this public function and identify likely tests.`
 
@@ -80,7 +80,7 @@ exhaustive.
 
 ## Data access
 
-Bit Lantern reads source files in the workspace selected by Codex and writes a disposable SQLite
+Bit Lantern reads source files in the workspace selected by Codex and writes a disposable HPQL
 index beneath that workspace. It sends navigation results to Codex because that is the plugin's
 requested function. Bit Lantern does not transmit source code, repository paths, symbols, queries,
 tool calls, editor state, Git remotes, or index metrics to the Bit Lantern licensing service.
@@ -98,7 +98,7 @@ The repository validates both the MCP-enabled Codex plugin and the skills-only a
 python3 scripts/check.py
 ```
 
-The generated archive is written to `dist/bitlantern-openai-skills-1.0.0-preview.34.zip`. Its
+The generated archive is written to `dist/bitlantern-openai-skills-1.0.0-preview.37.zip`. Its
 manifest intentionally omits `mcpServers`, and the archive contains no `.mcp.json` or `.app.json`.
 
 ## Support, privacy, and licensing
